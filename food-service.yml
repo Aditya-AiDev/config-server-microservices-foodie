@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/foodService_foodie
     username: postgres
-    password: Aditya@2003#
+    password: "{cipher}62776c8860035acbffd2f3299dedf9d5bbce33a23cd6f81410d90d355a64262d"
     driver-class-name: org.postgresql.Driver
     
   jpa:
